@@ -8,4 +8,4 @@ A simple currency converter built with HTML, CSS & JavaScript.
 - Clean UI
 
 ## Live Demo
-Coming soon...
+https://hamxii56.github.io/currency-converter/
